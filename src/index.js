@@ -13,7 +13,7 @@ const display = document.getElementById("display-meaning")
 
 async function getWord(word) {
     try {
-        const response = await fetch(`https://api.dictionaryapi.dev/api/v2/entries/en/hello`)
+        const response = await fetch(`https://api.dictionaryapi.dev/api/v2/entries/en/${word}`)
         const data = await response.json()
         if(data.length > 0) {
             displayMeaning(data)
