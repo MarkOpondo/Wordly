@@ -1,0 +1,63 @@
+*, *::before,*::after {
+    box-sizing: border-box;
+}
+
+body {
+    font-size: 16px;
+    padding: 0;
+    margin: 0;
+    /* padding: 10px; */
+    /* background-color: aqua; */
+}
+
+@media screen and (min-width: 481px) {
+    /* // display: flex; */
+    .container {
+        /* background-color: aqua; */
+        max-width: 720px;
+        height: auto;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+        align-items: center;
+    }
+
+    #search {
+        width: 100%;
+        background-color: black;
+        color: white;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-around;
+        min-height: 300px;
+    }
+
+    #input  {
+        min-width: 20rem;
+        min-height: 3rem;
+        border-radius: 1rem;
+        padding: .5rem;
+    }
+
+    #search-btn {
+        min-width: 10rem;
+        min-height: 2.5rem;
+        border-radius: .5rem;
+    }
+
+    #display-meaning {
+        min-width: 90%;
+        min-height: 20rem;
+        padding: 1rem;
+        margin: 2rem;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-around;
+        /* border: 1px solid black; */
+        box-shadow: 5px 5px 10px black;
+        border-radius: 1rem;
+    }
+
+}
