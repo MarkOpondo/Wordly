@@ -1,20 +1,30 @@
 *, *::before,*::after {
     box-sizing: border-box;
+    overflow-x: hidden;
 }
 
+/*  */
+/*  */
+/*  */
+/* Mobile */
 body {
     font-size: 16px;
     padding: 0;
     margin: 0;
+    line-height: 1.5rem;
     /* padding: 10px; */
     /* background-color: aqua; */
 }
 
-@media screen and (min-width: 481px) {
+/*  */
+/*  */
+/*  */
+/* Tablet */
+@media screen and (min-width: 320px) {
     /* // display: flex; */
     .container {
         /* background-color: aqua; */
-        max-width: 720px;
+        max-width: 768px;
         height: auto;
         display: flex;
         flex-direction: column;
@@ -24,7 +34,7 @@ body {
 
     #search {
         width: 100%;
-        background-color: black;
+        background-color: #1E104E;
         color: white;
         display: flex;
         flex-direction: column;
@@ -44,11 +54,15 @@ body {
         min-width: 10rem;
         min-height: 2.5rem;
         border-radius: .5rem;
+        background-color: #FF653F;
+        color: white;
+        border: none;
     }
 
     #display-meaning {
-        min-width: 90%;
+        /* min-width: 90%; */
         min-height: 20rem;
+        /* min-width: 99%; */
         padding: 1rem;
         margin: 2rem;
         display: flex;
@@ -56,8 +70,76 @@ body {
         align-items: center;
         justify-content: space-around;
         /* border: 1px solid black; */
-        box-shadow: 5px 5px 10px black;
+        box-shadow: 5px 5px 10px #FF653F;
         border-radius: 1rem;
     }
 
+    #display-saved {
+        /* min-width: 100%; */
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    #display-saved li {
+        min-width: 90%;
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-around;
+        box-shadow: 5px 5px 10px #FFC85C;
+        padding: 1rem;
+        margin: 2rem;
+        border-radius: 10px;
+    }
+
+    #display-saved li p {
+        min-width: 100%;
+        min-height: 1.5rem;
+        text-align: start;
+        /* list-style: disc; */
+    }
+
+}
+
+/*  */
+/*  */
+/*  */
+/*  */
+/* Desktop/Laptop  */
+@media screen and (min-width: 769px) {
+    .container {
+        max-width: 1024px;
+    }
+
+    #search {
+        width: 100%;
+        background-color: #1E104E;
+        color: white;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-around;
+        min-height: 300px;
+    }
+    
+    #display {
+        max-width: 100%;
+    }
+
+    #display-meaning {
+        min-width: 49%;
+        max-height: 60vh;
+    }
+
+}
+
+/*  */
+/*  */
+/*  */
+/* 1025px and beyond */
+@media screen and (min-width: 1025px){
+    
 }
